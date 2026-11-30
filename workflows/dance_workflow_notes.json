@@ -1,0 +1,36 @@
+{
+  "session": "comfy-h3-dance",
+  "config": "~/.config/colab-cli/comfy-h3-dance.json",
+  "first_frame": "dance_first_frame.jpg",
+  "first_frame_size": [
+    832,
+    1216
+  ],
+  "aspect": "832/1216 \u2248 0.684; official H3 short-edge cap is 768px, so preferred canvas is 768\u00d71120 (multiple of 32, nearly identical aspect).",
+  "preferred_resolution": [
+    768,
+    1120
+  ],
+  "fallback_resolution": [
+    704,
+    1024
+  ],
+  "fallback_resolution_2": [
+    640,
+    928
+  ],
+  "test_duration_s": 2,
+  "final_duration_s": 20,
+  "test_length_frames": 56,
+  "final_length_frames": 481,
+  "turbo_steps": 8,
+  "seed": 20261130,
+  "models": {
+    "diffusion_models": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+    "text_encoders": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "vae_video": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "vae_audio": "minimax_h3_audio_vae_fp32.safetensors",
+    "lora": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors"
+  },
+  "note": "15s at 736\u00d71280 peaked ~22048/23034 MiB. 20s is 481 vs 362 frames (~1.33\u00d7). 768\u00d71120 is slightly fewer pixels than 736\u00d71280. If 20s OOMs, retry once at 704\u00d71024 still targeting 20s. Only shorten duration if the smaller 20s still OOMs."
+}

@@ -1,0 +1,52 @@
+# Generated video / image outputs (never commit)
+outputs/
+frames/
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.tiff
+
+# Logs and runtime status on Colab or laptop
+*.log
+logs/
+/content/
+
+# Secrets and local Colab CLI state
+.env
+.env.*
+*.pem
+*_token*
+*oauth*
+colab-cli/
+.config/colab-cli/
+keyring/
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+*.egg-info/
+
+# Archives shipped alongside the repo (do not commit source tarballs)
+*.tgz
+*.tar.gz
+colab-comfyui-h3-src*.tgz
+
+# OS / editor
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
